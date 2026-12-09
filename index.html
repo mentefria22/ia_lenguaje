@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Pagina sobre las inteligencias artificiales." />
+    <title>Intel·ligència artificial</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="favicon.ico" type="image/png">
+</head>
+
+<body style="background-color: #051f2f; color: #ccc; font-family: Arial; font-size: 16px; margin: 30px;">
+
+    <header>
+        <img src="ia.jpg" width="750" height="310">
+
+        <nav>
+            <ul>
+                <li><a href="#seccion1">DeepSeek</a></li>
+                <li><a href="#seccion2">Qwen</a></li>
+                <li><a href="#seccion3">Grok</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h1>Inteligencia artificial</h1>
+        </section>
+        <section id="seccion1">
+            <h2><a href="https://deepseek.es/">DeepSeek</a></h2>
+            <img src="deepseek.png" width="100" height="100">
+            <p>Es una inteligencia artificial china de codigo abierto que se caracteriza por modelos de lenguaje a gran
+                escala, utiliza el aprendizaje por refuerzo y usa la arquitectura Mixture of Experts. </p>
+        </section>
+        <section id="seccion2">
+            <h2><a href="https://qwen.ai/home">Qwen</a></h2>
+            <img src="qwen.png" width="100" height="100">
+
+            <p>Es una inteligencia artificial de codigo abierto muy parecida a Deep Seek pero tienen diferencias como
+                por ejempplo el multimodal, utiliza la licencia de Apache2 y es muy fuerte en todos los idiomas al
+                contrario de Deep Seek que solo es fuerte en chino e ingles. </p>
+        </section>
+        <section id="seccion3">
+            <h2><a href="https://grok.com/">Grok</a></h2>
+            <img src="grok.png" width="100" height="100">
+
+            <p>Es una inteligencia artificial desarrollada por xAI diseñado para responder preguntas, generar contenido,
+                programar y analizar datos con una personalidad directa, irónica y menos filtrada. ⁠Esta asociada en
+                tiempo real con la red ssocial de X lo que hace que este siempre al dia con las tendencias de las redes
+                sociales. </p>
+        </section>
+        <h1>Comparativa d'eines d'IA</h1>
+
+        <h1>Comparativa d'eines d'IA</h1>
+
+        <table border="1">
+            <tr>
+                <th rowspan="2">Categoria</th>
+                <th rowspan="2">Eina d'IA</th>
+                <th colspan="2">Plans disponibles</th>
+            </tr>
+
+            <tr>
+                <th>Gratuït</th>
+                <th>De pagament</th>
+            </tr>
+
+            <tr>
+                <td rowspan="3">IA</td>
+                <td>DeepSeek</td>
+                <td>Sí</td>
+                <td>Gratuït</td>
+            </tr>
+
+            <tr>
+                <td>Qwen</td>
+                <td>Sí</td>
+                <td>De pagament</td>
+            </tr>
+
+            <tr>
+                <td>Grok</td>
+                <td>Sí</td>
+                <td>De pagament</td>
+            </tr>
+        </table>
+
+
+
+        <h1>Deixa la teva valoració</h1>
+
+        <form action="submit" method="POST">
+
+            <label for="nom">Nom:</label>
+            <input type="text" id="nom" name="nom" placeholder="Escriu el teu nom">
+
+            <br><br> <!-- NUEVO: no sale en tus apuntes -->
+
+            <label for="correu">Correu electrònic:</label>
+            <input type="email" id="correu" name="correu" placeholder="exemple@gmail.com">
+            <!-- NUEVO: type="email" no sale en tus apuntes -->
+
+            <br><br> <!-- NUEVO -->
+
+            <label for="ia">Quina IA vols valorar?</label>
+            <select id="ia" name="ia">
+                <option>DeepSeek</option>
+                <option>Qwen</option>
+                <option>Grok</option>
+            </select>
+
+            <br><br> <!-- NUEVO -->
+
+            <p>Com valores aquesta IA?</p>
+            <!-- NUEVO: etiqueta p -->
+
+            <input type="radio" id="excellent" name="valoracio">
+            <!-- NUEVO: type="radio" -->
+            <label for="excellent">Excel·lent</label>
+
+            <input type="radio" id="bona" name="valoracio">
+            <!-- NUEVO: type="radio" -->
+            <label for="bona">Bona</label>
+
+            <input type="radio" id="millorable" name="valoracio">
+            <!-- NUEVO: type="radio" -->
+            <label for="millorable">Millorable</label>
+
+            <br><br> <!-- NUEVO -->
+
+            <label for="comentari">Comentari:</label>
+            <br> <!-- NUEVO -->
+
+            <textarea id="comentari" name="comentari" rows="4" cols="40"
+                placeholder="Escriu aquí els teus comentaris..."></textarea>
+
+            <br><br> <!-- NUEVO -->
+
+            <input type="checkbox" id="novetats" name="novetats">
+            <!-- NUEVO: type="checkbox" -->
+            <label for="novetats">Vull rebre novetats sobre IA</label>
+
+            <br><br> <!-- NUEVO -->
+
+            <input type="submit" value="Enviar">
+
+        </form>
+
+
+
+    </main>
+</body>
+
+</html>
